@@ -1,0 +1,169 @@
+.payslip {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.payslip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.payslip-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.btn-download {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.btn-download:hover {
+  opacity: 0.9;
+}
+
+.payslip-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.payslip-header-info {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #667eea;
+}
+
+.payslip-header-info h1 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 32px;
+}
+
+.period {
+  margin: 0;
+  color: #666;
+  font-size: 18px;
+}
+
+.payslip-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.payslip-section h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 20px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.info-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item.total {
+  font-weight: 600;
+  font-size: 18px;
+  padding-top: 15px;
+  margin-top: 10px;
+  border-top: 2px solid #ddd;
+  border-bottom: none;
+}
+
+.label {
+  color: #666;
+}
+
+.value {
+  color: #333;
+  font-weight: 500;
+}
+
+.earnings-section {
+  background: #e8f5e9;
+}
+
+.deductions-section {
+  background: #ffebee;
+}
+
+.attendance-section {
+  background: #e3f2fd;
+}
+
+.net-salary-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+}
+
+.net-salary-section h3 {
+  color: white;
+  border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+
+.net-salary-section .info-item {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.net-salary-section .label,
+.net-salary-section .value {
+  color: white;
+}
+
+.net-amount {
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: 20px;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .payslip-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .btn-download {
+    width: 100%;
+  }
+
+  .payslip-header-info h1 {
+    font-size: 24px;
+  }
+
+  .net-amount {
+    font-size: 36px;
+  }
+}
+
